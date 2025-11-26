@@ -1,0 +1,36 @@
+C:\Users\foto1\OneDrive\Escritorio\VISUAL ESTUDIO\APP\PRACTICA_5\PRACTICA_5\bin\Debug\PRACTICA_5.exe.config
+C:\Users\foto1\OneDrive\Escritorio\VISUAL ESTUDIO\APP\PRACTICA_5\PRACTICA_5\bin\Debug\PRACTICA_5.exe
+C:\Users\foto1\OneDrive\Escritorio\VISUAL ESTUDIO\APP\PRACTICA_5\PRACTICA_5\bin\Debug\PRACTICA_5.pdb
+C:\Users\foto1\OneDrive\Escritorio\VISUAL ESTUDIO\APP\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.csproj.AssemblyReference.cache
+C:\Users\foto1\OneDrive\Escritorio\VISUAL ESTUDIO\APP\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.Form1.resources
+C:\Users\foto1\OneDrive\Escritorio\VISUAL ESTUDIO\APP\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.Properties.Resources.resources
+C:\Users\foto1\OneDrive\Escritorio\VISUAL ESTUDIO\APP\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.csproj.GenerateResource.cache
+C:\Users\foto1\OneDrive\Escritorio\VISUAL ESTUDIO\APP\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.csproj.CoreCompileInputs.cache
+C:\Users\foto1\OneDrive\Escritorio\VISUAL ESTUDIO\APP\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.exe
+C:\Users\foto1\OneDrive\Escritorio\VISUAL ESTUDIO\APP\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.pdb
+C:\Users\foto1\OneDrive\Escritorio\VISUAL ESTUDIO\APP\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.exe.config
+C:\Users\foto1\OneDrive\Escritorio\VISUAL ESTUDIO\APP\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.Form2.resources
+C:\Users\foto1\OneDrive\Escritorio\PRACTICA_5\PRACTICA_5\bin\Debug\PRACTICA_5.exe.config
+C:\Users\foto1\OneDrive\Escritorio\PRACTICA_5\PRACTICA_5\bin\Debug\PRACTICA_5.exe
+C:\Users\foto1\OneDrive\Escritorio\PRACTICA_5\PRACTICA_5\bin\Debug\PRACTICA_5.pdb
+C:\Users\foto1\OneDrive\Escritorio\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.csproj.AssemblyReference.cache
+C:\Users\foto1\OneDrive\Escritorio\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.exe.config
+C:\Users\foto1\OneDrive\Escritorio\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.Form1.resources
+C:\Users\foto1\OneDrive\Escritorio\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.Form2.resources
+C:\Users\foto1\OneDrive\Escritorio\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.Properties.Resources.resources
+C:\Users\foto1\OneDrive\Escritorio\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.csproj.GenerateResource.cache
+C:\Users\foto1\OneDrive\Escritorio\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.csproj.CoreCompileInputs.cache
+C:\Users\foto1\OneDrive\Escritorio\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.exe
+C:\Users\foto1\OneDrive\Escritorio\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.pdb
+C:\Users\Rodrigo\Desktop\PRACTICA_5\PRACTICA_5\PRACTICA_5\bin\Debug\PRACTICA_5.exe.config
+C:\Users\Rodrigo\Desktop\PRACTICA_5\PRACTICA_5\PRACTICA_5\bin\Debug\PRACTICA_5.exe
+C:\Users\Rodrigo\Desktop\PRACTICA_5\PRACTICA_5\PRACTICA_5\bin\Debug\PRACTICA_5.pdb
+C:\Users\Rodrigo\Desktop\PRACTICA_5\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.csproj.AssemblyReference.cache
+C:\Users\Rodrigo\Desktop\PRACTICA_5\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.exe.config
+C:\Users\Rodrigo\Desktop\PRACTICA_5\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.Form1.resources
+C:\Users\Rodrigo\Desktop\PRACTICA_5\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.Form2.resources
+C:\Users\Rodrigo\Desktop\PRACTICA_5\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.Properties.Resources.resources
+C:\Users\Rodrigo\Desktop\PRACTICA_5\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.csproj.GenerateResource.cache
+C:\Users\Rodrigo\Desktop\PRACTICA_5\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.csproj.CoreCompileInputs.cache
+C:\Users\Rodrigo\Desktop\PRACTICA_5\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.exe
+C:\Users\Rodrigo\Desktop\PRACTICA_5\PRACTICA_5\PRACTICA_5\obj\Debug\PRACTICA_5.pdb
